@@ -1,4 +1,4 @@
-#TThe website is closed because my daughter didn't want to learn English with her mom. But at least her mom learned how to build websites.
+# The website is closed because my daughter didn't want to learn English with her mom. But at least her mom learned how to build websites.
 
 # Masha’s English
 A simple website designed to make learning English approachable and motivating, with short exercises, reading activities, grammar in context, jokes, and pictures. New materials are added gradually. A white background, green accents, and a mobile-friendly layout keep the focus on the content.
