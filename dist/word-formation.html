@@ -14,7 +14,7 @@
 <link rel="icon" href="favicon.svg?v=cat-m-1" type="image/svg+xml">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="apple-touch-icon" sizes="180x180" href="icons/apple-touch-icon.png">
-<script src="online-app.js?v=1" defer></script>
+<script src="online-app.js?v=2" defer></script>
 <style>
 .word-formation{color:#222}.word-picker{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin-bottom:36px}.word-picker select{background:white;color:#222;border:1px solid #cbd8ce;border-radius:8px;padding:10px 36px 10px 12px;min-width:170px}.word-exercise h2{color:var(--green);font-size:30px;margin:0 0 16px}.word-exercise p{margin:0 0 22px}.sentences{padding-left:28px}.sentences li{padding-left:6px;margin-bottom:17px}.answer-reveal{margin-top:30px}.answer-reveal summary{display:inline-block;cursor:pointer;list-style:none;background:white;color:var(--green);border:2px solid var(--green);border-radius:999px;padding:10px 25px;font-weight:700}.answer-reveal summary::-webkit-details-marker{display:none}.answer-reveal summary:hover{background:#f0f7f1}.answer-reveal summary:focus-visible,.word-picker select:focus-visible{outline:3px solid var(--green);outline-offset:4px}.answers{padding:20px 0 0 28px;margin:0}.answers li{padding-left:6px;margin-bottom:6px}[hidden]{display:none!important}
 </style>
@@ -120,5 +120,6 @@ function showWord(word) {
 picker.addEventListener('change', () => showWord(picker.value));
 showWord(picker.value);
 </script>
+<details style="margin:1rem auto;max-width:42rem;padding:0 1rem;font-size:0.875rem"><summary style="cursor:pointer">Privacy · Visit statistics</summary><p>Visit counts use <a href="https://umami.is/privacy" rel="noreferrer" style="color:inherit">Umami Cloud</a>. It processes your IP address and browser information to estimate visits. Only the project name is reported as the page. Enable Do Not Track or Global Privacy Control to opt out.</p></details>
 </body>
 </html>
